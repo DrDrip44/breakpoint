@@ -1,0 +1,16 @@
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\bin\Debug\net7.0-windows\FutureValue.exe
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\bin\Debug\net7.0-windows\FutureValue.deps.json
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\bin\Debug\net7.0-windows\FutureValue.runtimeconfig.json
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\bin\Debug\net7.0-windows\FutureValue.dll
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\bin\Debug\net7.0-windows\FutureValue.pdb
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\obj\Debug\net7.0-windows\FutureValue.frmFutureValue.resources
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\obj\Debug\net7.0-windows\FutureValue.csproj.GenerateResource.cache
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\obj\Debug\net7.0-windows\FutureValue.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\obj\Debug\net7.0-windows\FutureValue.AssemblyInfoInputs.cache
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\obj\Debug\net7.0-windows\FutureValue.AssemblyInfo.cs
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\obj\Debug\net7.0-windows\FutureValue.csproj.CoreCompileInputs.cache
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\obj\Debug\net7.0-windows\FutureValue.dll
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\obj\Debug\net7.0-windows\refint\FutureValue.dll
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\obj\Debug\net7.0-windows\FutureValue.pdb
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\obj\Debug\net7.0-windows\FutureValue.genruntimeconfig.cache
+C:\Users\dtharp1s\Downloads\BookApps-20250819T190704Z-1-001\BookApps\ch05\FutureValue\FutureValue\obj\Debug\net7.0-windows\ref\FutureValue.dll
